@@ -17,7 +17,7 @@ An analysis of 15,000 food delivery orders and 500 restaurants across 5 Indian c
 | Total orders | 15,000 |
 | Total order value | ₹1,55,73,886.64 |
 | Average order value (AOV) | ₹1,038.26 |
-| Average delivery time | 52.39 minutes* |
+| Average delivery time | 52.39 minutes |
 | Average customer rating | 3.00 / 5 |
 
 \* The dataset does not state a unit for delivery time; values range from 15–90, so minutes is the only sensible unit. This assumption is stated openly.
